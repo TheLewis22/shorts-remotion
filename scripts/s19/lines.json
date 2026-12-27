@@ -1,0 +1,11 @@
+[
+ ["h1", "hook", "Una medusa te pica, y te quema como el fuego."],
+ ["h2", "hook", "Tomás está en la playa, y su amigo le dice: ¡te hago pis encima, eso lo cura! Pero lo que de verdad le ayuda llega al final."],
+ ["a1", "pis", "Primer error: hacer pis encima. No sirve de nada, y puede hacer que los restos de la medusa suelten todavía más veneno."],
+ ["a2", "pis", "Así que Tomás sale del agua con calma, y no se toca la picadura. Sobre la piel quedan restos de tentáculo, llenos de cápsulas listas para disparar."],
+ ["b1", "frotar", "Segundo error: rascarse con arena, o con la toalla. Al rascar, aplasta las células que siguen pegadas a la piel, y le vuelven a picar."],
+ ["b2", "dulce", "Tercer error: lavarse con agua dulce, como la de la ducha o una botella. El cambio de agua también puede hacer que disparen su veneno."],
+ ["c1", "restos", "Así que se enjuaga con agua de mar, y quita los restos de tentáculo con unas pinzas, o con el borde de una tarjeta."],
+ ["z1", "final", "Y el truco final: agua caliente. Mete la zona en agua tan caliente como pueda aguantar sin quemarse, durante unos veinte minutos. El calor calma el dolor. Y si le cuesta respirar, o se marea, tiene que ir al médico enseguida."],
+ ["z2", "final", "¿Tú habrías dejado que te hicieran pis encima?"]
+]

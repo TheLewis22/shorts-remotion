@@ -1,0 +1,14 @@
+[
+ ["h1", "hook", "Imagina que tu vida tiene dos botones. Guardar partida... y cargar."],
+ ["h2", "hook", "Al principio, lo usas para tonterías."],
+ ["a1", "helado", "Se te cae el helado. Cargar. Helado salvado."],
+ ["a2", "examen", "Examen de matemáticas. Guardas antes de empezar. Sacas un cuatro. Cargar. Un cinco. Cargar. ¡Un veinte!"],
+ ["a3", "examen", "Tu profe no entiende nada. Para ella, solo pasó un segundo."],
+ ["b1", "cita", "Le hablas a la persona que te gusta. Hola, ¿vienes mucho por aquí? Cargar. Hola. Cargar. Hola... Cargar."],
+ ["b2", "cita", "Intento número ochenta y tres. Por fin se ríen juntos. Guardas. Guardas. Guardas."],
+ ["c1", "platano", "Pero un día guardas en el peor momento posible: medio segundo antes de pisar una cáscara de plátano."],
+ ["c2", "platano", "Cargar. Te resbalas. Cargar. Te resbalas. Cargar... Te resbalas."],
+ ["c3", "platano", "Lo intentas todo: saltar, gritar, cerrar los ojos... Siempre la misma cáscara."],
+ ["f1", "final", "Y ahí lo entiendes: vivir sin poder cargar... no era tan malo."],
+ ["z1", "cierre", "¿Qué momento de tu vida volverías a cargar? Te leo en los comentarios."]
+]

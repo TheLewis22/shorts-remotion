@@ -1,0 +1,11 @@
+[
+ ["h1", "hook", "El mar te arrastra hacia dentro, y no puedes volver."],
+ ["h2", "hook", "Lucía se está bañando en la playa, y de repente la orilla se aleja. Casi todos hacen lo mismo, y es justo lo que les agota. Lo que le salva llega al final."],
+ ["a1", "contra", "Es una corriente de resaca: un río de agua que va de la orilla hacia el mar. Primer error: nadar contra ella, directa a la playa."],
+ ["a2", "contra", "La corriente puede ir más rápida que un campeón de natación. Por mucho que bracee, no avanza, y se agota."],
+ ["b1", "panico", "Segundo error: entrar en pánico. La corriente no la hunde. Solo la aleja de la orilla. Casi todas pierden fuerza a pocos metros de la playa."],
+ ["b2", "panico", "Así que Lucía se calma, flota boca arriba, y levanta un brazo, moviéndolo, para pedir ayuda al socorrista."],
+ ["c1", "ver", "Tercer error: no mirar antes de entrar. Se reconoce por una franja donde no rompen las olas, con agua más oscura, o con espuma que se aleja de la orilla."],
+ ["z1", "final", "Y el truco final: nadar en paralelo a la orilla, de lado. Estas corrientes suelen ser estrechas, así que en pocos metros sale de ella, y vuelve a la playa en diagonal."],
+ ["z2", "final", "¿Tú habrías nadado directo a la orilla?"]
+]

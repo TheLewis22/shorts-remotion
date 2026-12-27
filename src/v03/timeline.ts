@@ -1,0 +1,30 @@
+// Generado por scripts/v03/timeline.py: no editar a mano.
+export type Line = { id: string; scene: string; text: string; from: number; dur: number };
+export const HAS_AUDIO = true;
+export const TOTAL_FRAMES = 10265;
+export const LINES: Line[] = [{"id": "h1", "scene": "hook", "text": "Detente. Antes de abrazar a alguien hoy, piensa esto:", "from": 24, "dur": 198},
+ {"id": "h2", "scene": "hook", "text": "mañana, ese abrazo paga tu café.", "from": 258, "dur": 131},
+ {"id": "h3", "scene": "hook", "text": "Y en tres meses, pierdes todos los abrazos gratis que alguna vez tuviste... y nadie te explica por qué.", "from": 407, "dur": 344},
+ {"id": "r1", "scene": "rule", "text": "La regla es simple: a medianoche, todo el dinero del mundo desaparece. Billetes, monedas, tarjetas, cuentas del banco. Todo.", "from": 835, "dur": 440},
+ {"id": "r2", "scene": "rule", "text": "Desde mañana, la única forma de pagar es con abrazos. Vamos a ver qué pasa: desde el primer café, hasta el día en que un abrazo vale más que una casa.", "from": 1293, "dur": 547},
+ {"id": "a1", "scene": "day1", "text": "Día uno. Vas por tu café de siempre. El cajero abre los brazos. Un café: un abrazo.", "from": 1894, "dur": 352},
+ {"id": "a2", "scene": "day1", "text": "Detrás de ti, la fila se pone rara. Un señor paga el pan con un abrazo largo. Una niña paga un chicle con un abrazo de lado.", "from": 2264, "dur": 421},
+ {"id": "a3", "scene": "day1", "text": "Para la noche, todo el mundo tiene la misma duda: ¿cuánto vale un abrazo de verdad?", "from": 2702, "dur": 274},
+ {"id": "b1", "scene": "week", "text": "Semana uno. Aparecen los precios. Un café, un abrazo. Una pizza, cinco. Un auto, dos mil abrazos.", "from": 3031, "dur": 325},
+ {"id": "b2", "scene": "week", "text": "Y como nadie puede abrazar dos mil veces en un día, nacen los bancos de abrazos. Abrazas a la cajera, y ella te anota el abrazo en una tarjeta.", "from": 3373, "dur": 580},
+ {"id": "b3", "scene": "week", "text": "Por primera vez en la historia, el banco te recibe con los brazos abiertos. Literalmente.", "from": 3971, "dur": 292},
+ {"id": "c1", "scene": "month", "text": "Mes uno. Y aquí el mundo se pone injusto.", "from": 4342, "dur": 172},
+ {"id": "c2", "scene": "month", "text": "Las personas más ricas ya no son las que tienen empresas. Son las que abrazan a cualquiera, a cualquier hora, sin pensarlo.", "from": 4532, "dur": 386},
+ {"id": "c3", "scene": "month", "text": "Y los tímidos... los tímidos se quedan sin nada. Pagar la renta es abrazar al casero treinta veces. Y algunos prefieren dormir en el coche.", "from": 4936, "dur": 488},
+ {"id": "d1", "scene": "inflation", "text": "Mes tres. Pasa lo que siempre pasa cuando hay demasiado dinero: inflación.", "from": 5501, "dur": 240},
+ {"id": "d2", "scene": "inflation", "text": "Todo el mundo abraza tanto que los abrazos ya no valen nada. Un café, que costaba un abrazo, ahora cuesta veinte. Y tienen que ser abrazos largos, de cinco segundos, revisados con cronómetro.", "from": 5759, "dur": 700},
+ {"id": "d3", "scene": "inflation", "text": "Y entonces pasa lo peor: ya nadie te abraza gratis. Si tu mamá te abraza, está gastando su dinero. Si tu amigo te abraza, te está prestando.", "from": 6478, "dur": 493},
+ {"id": "d4", "scene": "inflation", "text": "Ahí está la respuesta: no perdiste los abrazos. Los convertiste en dinero.", "from": 6988, "dur": 273},
+ {"id": "e1", "scene": "year", "text": "Año uno. La gente tiene casas, autos y tarjetas llenas de abrazos. Pero algo raro pasa: todos se sienten solos.", "from": 7375, "dur": 446},
+ {"id": "e2", "scene": "year", "text": "Hasta que un día, en una plaza, alguien levanta un letrero escrito a mano: \"Abrazos gratis\".", "from": 7839, "dur": 320},
+ {"id": "e3", "scene": "year", "text": "La gente se queda mirando. Nadie lo entiende. ¿Gratis? ¿Sin anotarlo? ¿Sin cobrar?", "from": 8177, "dur": 319},
+ {"id": "e4", "scene": "year", "text": "Una señora se acerca, lo abraza... y se pone a llorar.", "from": 8537, "dur": 206},
+ {"id": "f1", "scene": "final", "text": "Al día siguiente, hay cien letreros. A la semana, un millón.", "from": 8881, "dur": 226},
+ {"id": "f2", "scene": "final", "text": "Y la economía de los abrazos se derrumba, porque nadie quiere pagar por algo que ya le están regalando.", "from": 9125, "dur": 297},
+ {"id": "f3", "scene": "final", "text": "Y por primera vez en un año, un abrazo vuelve a ser lo que era: lo único que no se puede comprar.", "from": 9440, "dur": 338},
+ {"id": "z1", "scene": "close", "text": "Y tú, ¿serías rico o pobre en este mundo? Escríbelo en los comentarios.", "from": 9904, "dur": 253}];

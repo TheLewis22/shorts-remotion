@@ -1,0 +1,13 @@
+[
+ ["h1", "hook", "Despiertas dentro de un juego de terror. Solo hay una regla: si corres, el monstruo te oye."],
+ ["h2", "hook", "Y tu linterna tiene tres por ciento de batería."],
+ ["a1", "pasillo", "Caminas despacito por el pasillo. Cada paso cruje. Al fondo, una puerta roja con candado."],
+ ["a2", "pasillo", "Detrás de ti, algo respira. No corras... no corras..."],
+ ["b1", "sotano", "Bajas al sótano. Cada escalón cruje más fuerte que el anterior."],
+ ["b2", "sotano", "Ahí está la llave. Y al lado... dos ojos amarillos que te miran."],
+ ["c1", "huida", "Y tu cuerpo hace justo lo que no debía hacer. Correr."],
+ ["c2", "huida", "El monstruo corre detrás. Tú corres más rápido. Batería: uno por ciento."],
+ ["f1", "puerta", "Llegas a la puerta roja, metes la llave, la abres... y aparece un cartel: continuará en la segunda parte. Nueve noventa y nueve."],
+ ["f2", "puerta", "El monstruo también lo lee. Se sienta a tu lado. Ninguno de los dos se lo puede creer."],
+ ["z1", "cierre", "¿Hasta dónde llegarías tú? ¿Pasillo, sótano o puerta? Te leo en los comentarios."]
+]

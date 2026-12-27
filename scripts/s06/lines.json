@@ -1,0 +1,12 @@
+[
+ ["h1","hook","Abres los ojos... y no te puedes mover. Solo puedes decir una frase: ¡Bienvenido a nuestro pueblo, viajero!"],
+ ["h2","hook","Felicidades. Eres un NPC."],
+ ["r1","rutina","Cada mañana, a las ocho en punto, caminas tres pasos a la izquierda. Tres a la derecha. Y vuelta a empezar."],
+ ["r2","rutina","Pasa un jugador. ¡Bienvenido a nuestro pueblo, viajero! Ni te mira. Y se lleva tu olla."],
+ ["r3","rutina","Otro jugador te salta encima. Cuarenta y siete veces. Y tú... solo sonríes."],
+ ["b1","bug","Pero un día, algo falla. Un error en el juego. Y por primera vez en tu vida... das un cuarto paso."],
+ ["b2","bug","Detrás del pueblo, el mundo no existe. Solo hay un vacío gris, infinito... y una casa a medio terminar."],
+ ["f1","final","Corres a contárselo a todos. Abres la boca, y sale: ¡Bienvenido a nuestro pueblo, viajero!"],
+ ["f2","final","Llega una actualización y todo vuelve a la normalidad. Pero ahora, cuando pasa un jugador... le guiñas un ojo."],
+ ["z1","cierre","¿Qué frase dirías tú, todo el día, para siempre? Te leo en los comentarios."]
+]

@@ -1,0 +1,13 @@
+[
+ ["h1", "hook", "Un tiburón empieza a dar vueltas a tu alrededor."],
+ ["h2", "hook", "Ana está nadando lejos de la orilla, y ve la aleta. Casi todos reaccionan igual, y es justo lo que el tiburón quiere. Lo que le salva llega al final."],
+ ["a1", "chapotea", "Primer error: nadar deprisa y salpicando hacia la playa. Para un tiburón, tanto chapoteo parece un pez herido."],
+ ["a2", "chapotea", "Así que Ana no escapa a lo loco. Se mueve despacio, con brazadas suaves, sin dejar de vigilarlo."],
+ ["b1", "espalda", "Segundo error: darle la espalda. Muchos tiburones atacan por sorpresa, cuando su presa no mira."],
+ ["b2", "espalda", "Ana gira el cuerpo para tenerlo siempre de frente. Si hay rocas cerca, pega la espalda a ellas."],
+ ["c1", "embiste", "Y entonces, el tiburón se lanza hacia ella."],
+ ["c2", "embiste", "Tercer error: hacerse la muerta. Para un tiburón, una presa quieta es una presa fácil."],
+ ["d1", "nariz", "Ana le da un golpe en la nariz. Pero en el agua es difícil acertar, y casi no le hace nada."],
+ ["z1", "final", "La respuesta: pelea, y apunta a sus puntos débiles. Golpea los ojos, o las branquias, las ranuras que tiene detrás de la cabeza. Así consigue que la suelte, y sale del agua sin chapotear."],
+ ["z2", "final", "¿Tú sabías lo de las branquias?"]
+]

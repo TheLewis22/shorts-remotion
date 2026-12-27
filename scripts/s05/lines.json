@@ -1,0 +1,14 @@
+[
+ ["h1","hook","Despiertas en un avión con otras noventa y nueve personas. Solo uno puede ganar."],
+ ["h2","hook","Y tú... ni siquiera sabes usar un paracaídas."],
+ ["s1","salto","Saltas. Todos van a la ciudad grande. Tú caes en una casita en medio de la nada."],
+ ["s2","casa","Buscas un arma. Encuentras... una sartén. Y una curita."],
+ ["z1","zona","Aparece un aviso: la zona se está cerrando. Una pared morada viene hacia ti."],
+ ["z2","zona","Corres. Corres tanto que pierdes un zapato. Quedan cincuenta."],
+ ["c1","arbusto","Te escondes en un arbusto. Veinte minutos. Quedan diez."],
+ ["c2","arbusto","Alguien más se mete en tu arbusto. Se miran. Nadie dice nada."],
+ ["f1","final","Quedan dos. Tú y el del arbusto. Él tiene un rifle. Tú, una sartén."],
+ ["f2","final","Te apunta... y se queda sin balas. Sartenazo. Ganaste."],
+ ["f3","final","Abres los ojos. Era la alarma. Y hoy tienes examen."],
+ ["y1","cierre","¿Con qué arma ganarías tú? Te leo en los comentarios."]
+]

@@ -1,0 +1,62 @@
+[
+ [
+  "h1",
+  "hook",
+  "Un oso te persigue. ¿Corres?"
+ ],
+ [
+  "h2",
+  "hook",
+  "Tomás va de excursión, y su amigo le grita: ¡corre y súbete a un árbol! Pero lo que le salva la vida llega al final."
+ ],
+ [
+  "a1",
+  "corre",
+  "Primer error: correr. Un oso corre tan rápido como un caballo de carreras, a más de cincuenta kilómetros por hora."
+ ],
+ [
+  "a2",
+  "corre",
+  "Y si huyes, para el oso eres una presa. Le estás invitando a perseguirte."
+ ],
+ [
+  "b1",
+  "arbol",
+  "Segundo error: subirse a un árbol. Los osos negros y los pardos también trepan, y mucho mejor que tú."
+ ],
+ [
+  "b2",
+  "quieto",
+  "Así que Tomás se queda quieto. Habla tranquilo, levanta los brazos para parecer más grande, y retrocede muy despacio, de lado."
+ ],
+ [
+  "c1",
+  "carga",
+  "Y entonces llega lo peor. El oso baja la cabeza, y carga directo hacia él."
+ ],
+ [
+  "c2",
+  "carga",
+  "Su amigo ya no grita. Tomás aguanta sin moverse, y el oso frena a pocos metros. Solo era un farol."
+ ],
+ [
+  "d1",
+  "muerto",
+  "Pero el oso vuelve a acercarse. Tomás se tumba boca abajo, con la mochila puesta y las manos detrás del cuello, y abre las piernas para que no le pueda dar la vuelta."
+ ],
+ [
+  "d2",
+  "muerto",
+  "El oso le huele, le empuja, se aburre, y se marcha. Tomás espera quieto unos minutos más."
+ ],
+ [
+  "z1",
+  "final",
+  "¿Corres? Nunca. Y el truco final depende del oso: si es pardo, hazte el muerto. Si es un oso negro, ni se te ocurra: pelea y golpéale en la cara."
+ ],
+ [
+  "z2",
+  "final",
+  "¿Tú habrías corrido, o te habrías hecho el muerto?"
+ ]
+]

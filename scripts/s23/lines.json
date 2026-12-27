@@ -1,0 +1,11 @@
+[
+ ["h1", "hook", "Un enjambre de abejas te ataca."],
+ ["h2", "hook", "Tomás pisa sin querer una colmena en el campo, y cientos de abejas salen a por él. Lo que le salva llega al final."],
+ ["a1", "quieto", "Primer error: quedarse quieto, como con un oso. Con las abejas es al revés: tiene que correr, y no parar. Pueden perseguirle durante cientos de metros."],
+ ["a2", "manotear", "Segundo error: manotear para espantarlas. Al aplastar una, suelta un olor de alarma, y llegan muchas más. Por eso, nada de golpes: solo correr."],
+ ["b1", "agua", "Tercer error: tirarse al agua. Las abejas esperan encima, y en cuanto saca la cabeza, le pican. Pueden esperarle varios minutos."],
+ ["c1", "correr", "Así que Tomás corre en línea recta, tapándose la cara y la cabeza con la camiseta, porque es donde más van a picar."],
+ ["c2", "correr", "Corre hasta meterse en un coche, o en una casa. Algunas le siguen dentro, pero muchas menos."],
+ ["z1", "final", "Y el truco final: quitar los aguijones cuanto antes, rascando con una uña o con una tarjeta. El aguijón sigue soltando veneno, así que cada segundo cuenta. Y si le pican muchas, o le cuesta respirar, al médico."],
+ ["z2", "final", "¿Tú te habrías tirado al agua?"]
+]

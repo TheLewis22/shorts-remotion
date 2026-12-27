@@ -1,0 +1,182 @@
+[
+ {
+  "id": "h1",
+  "scene": "hook",
+  "text": "Detente. Mañana despiertas con la voz de tu abuela, por veinticuatro horas."
+ },
+ {
+  "id": "h2",
+  "scene": "hook",
+  "text": "A las nueve de la noche te llama tu mamá. Y lo que pasa después... nadie lo ve venir."
+ },
+ {
+  "id": "r1",
+  "scene": "rule",
+  "text": "La regla es esta: a medianoche, todas las voces del mundo se mezclan. Nadie elige."
+ },
+ {
+  "id": "r2",
+  "scene": "rule",
+  "text": "Hablas tú, pero sale la voz de otra persona. Dura veinticuatro horas."
+ },
+ {
+  "id": "r3",
+  "scene": "rule",
+  "text": "Y a ti te tocó la de tu abuela. La que ya no está."
+ },
+ {
+  "id": "a1",
+  "scene": "s7",
+  "text": "Siete de la mañana. Te miras al espejo y dices: \"Qué asco, es lunes\"."
+ },
+ {
+  "id": "a2",
+  "scene": "s7",
+  "text": "Y lo dice tu abuela. Con su ternura de siempre."
+ },
+ {
+  "id": "a3",
+  "scene": "s7",
+  "text": "Tu perro te ladra... con tu voz. \"¡Guau!\". Pero es tu voz."
+ },
+ {
+  "id": "a4",
+  "scene": "s7",
+  "text": "Los dos se miran en silencio."
+ },
+ {
+  "id": "b1",
+  "scene": "bus",
+  "text": "En el bus nadie habla. El chofer tiene voz de niño de cinco años."
+ },
+ {
+  "id": "b2",
+  "scene": "bus",
+  "text": "La señora de al lado, voz de locutor de estadio. Alguien estornuda y suena como una trompeta."
+ },
+ {
+  "id": "b3",
+  "scene": "bus",
+  "text": "Cuarenta personas, y es el viaje más silencioso de la historia."
+ },
+ {
+  "id": "c1",
+  "scene": "ofi",
+  "text": "Tu jefe entra furioso y grita: \"¡Quiero ese informe para hoy!\"."
+ },
+ {
+  "id": "c2",
+  "scene": "ofi",
+  "text": "Pero tiene voz de bebé. Nadie puede tomarlo en serio."
+ },
+ {
+  "id": "c3",
+  "scene": "ofi",
+  "text": "Tú le respondes con la voz de tu abuela: \"Ay, mijito, siéntate, ¿ya comiste?\"."
+ },
+ {
+  "id": "c4",
+  "scene": "ofi",
+  "text": "Y el jefe... se sienta. Y se come un pan."
+ },
+ {
+  "id": "d1",
+  "scene": "mundo",
+  "text": "Al mediodía, el mundo es un caos. El noticiero lo lee alguien con voz de ardilla."
+ },
+ {
+  "id": "d2",
+  "scene": "mundo",
+  "text": "Los audios del celular ya no sirven: nadie sabe quién los mandó."
+ },
+ {
+  "id": "d3",
+  "scene": "mundo",
+  "text": "Y en todo el país, la gente descubre algo raro: con una voz de abuela, todo el mundo te hace caso."
+ },
+ {
+  "id": "e1",
+  "scene": "cafe",
+  "text": "Pides un café. El chico de la caja te escucha y sonríe."
+ },
+ {
+  "id": "e2",
+  "scene": "cafe",
+  "text": "Te pone galletas extra. \"Me recordó a mi abuela\", te dice."
+ },
+ {
+  "id": "e3",
+  "scene": "cafe",
+  "text": "Y empiezas a notar algo. La gente te trata más bonito."
+ },
+ {
+  "id": "f1",
+  "scene": "frases",
+  "text": "A las seis de la tarde ya no solo tienes su voz."
+ },
+ {
+  "id": "f2",
+  "scene": "frases",
+  "text": "Te sale \"abrígate\". Te sale \"¿comiste?\". Te sale \"cuídate, mijito\", a un señor que no conoces."
+ },
+ {
+  "id": "f3",
+  "scene": "frases",
+  "text": "Son sus frases. Las tenías guardadas y no lo sabías."
+ },
+ {
+  "id": "g1",
+  "scene": "llamada",
+  "text": "Nueve de la noche. Te llama tu mamá. Contestas: \"Hola, ma\"."
+ },
+ {
+  "id": "g2",
+  "scene": "llamada",
+  "text": "Y del otro lado, silencio. Seis años sin escuchar esa voz."
+ },
+ {
+  "id": "g3",
+  "scene": "llamada",
+  "text": "No llora. No cuelga. Solo te dice: \"Dime algo más. Lo que sea\"."
+ },
+ {
+  "id": "g4",
+  "scene": "llamada",
+  "text": "Y hablan una hora. De nada. Del clima, de la comida. Ella no te pregunta nada difícil. Solo escucha."
+ },
+ {
+  "id": "k1",
+  "scene": "audio",
+  "text": "Diez minutos para la medianoche. Tu mamá te pide una cosa: \"Mándame un audio. Para guardarlo\"."
+ },
+ {
+  "id": "k2",
+  "scene": "audio",
+  "text": "Lo grabas: \"Abrígate, hija. ¿Ya comiste?\"."
+ },
+ {
+  "id": "k3",
+  "scene": "audio",
+  "text": "Y a medianoche... las voces vuelven a su lugar."
+ },
+ {
+  "id": "m1",
+  "scene": "fin",
+  "text": "Y ahí te das cuenta de algo. De tu abuela, nadie tenía una grabación. Ni una. Ese audio es el único."
+ },
+ {
+  "id": "m2",
+  "scene": "fin",
+  "text": "Al día siguiente llamas a tu mamá. Con tu voz de siempre. Y antes de colgar, le dices: \"Ma... ¿me mandas un audio?\"."
+ },
+ {
+  "id": "m3",
+  "scene": "fin",
+  "text": "Por cierto: tu perro volvió a ladrar normal. Casi siempre."
+ },
+ {
+  "id": "z1",
+  "scene": "cierre",
+  "text": "Y tú, ¿de quién te gustaría tener la voz por un día? Cuéntamelo en los comentarios. Y hoy, graba la voz de alguien que quieres."
+ }
+]

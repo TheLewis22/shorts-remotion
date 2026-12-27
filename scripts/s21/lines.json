@@ -1,0 +1,11 @@
+[
+ ["h1", "hook", "Una avalancha baja por la montaña, directa hacia ti."],
+ ["h2", "hook", "Tomás esquía fuera de pista, y oye un crujido. La nieve empieza a moverse. Lo que le salva la vida llega al final."],
+ ["a1", "huir", "Primer error: escapar montaña abajo. Una avalancha puede superar los cien kilómetros por hora. Casi ningún esquiador va tan rápido, y menos con miedo."],
+ ["a2", "huir", "Así que Tomás esquía hacia un lado, para salir de su camino. Los bordes de una avalancha se mueven más despacio que el centro."],
+ ["b1", "nadar", "Pero la nieve le alcanza. Segundo error: dejarse llevar sin luchar. Tiene que nadar, con fuerza, para mantenerse arriba."],
+ ["b2", "gritar", "Tercer error: gritar sin parar. Bajo la nieve gasta el poco aire que tiene, y casi nadie le oye. Es mejor guardar el aire y gritar solo cuando oiga a alguien cerca."],
+ ["c1", "manos", "Cuando la nieve empieza a frenar, se pone una mano delante de la cara, y estira el otro brazo hacia arriba."],
+ ["z1", "final", "Ese es el truco final: el hueco delante de la cara es su bolsa de aire, y la mano levantada puede asomar para que le encuentren. Al pararse, la nieve se endurece como el cemento, así que lo hace antes de que frene del todo."],
+ ["z2", "final", "¿Tú sabías lo de la bolsa de aire?"]
+]

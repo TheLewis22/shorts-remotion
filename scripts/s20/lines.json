@@ -1,0 +1,11 @@
+[
+ ["h1", "hook", "Tu coche cae al agua, y empieza a hundirse."],
+ ["h2", "hook", "Tomás pierde el control en una curva, y el coche acaba en un río. Tiene menos de un minuto, y casi todos lo malgastan. Lo que le salva llega al final."],
+ ["a1", "llamar", "Primer error: llamar a emergencias. Mientras explica dónde está, el agua sube, y pierde un tiempo que no tiene."],
+ ["a2", "puerta", "Segundo error: intentar abrir la puerta. Con el agua empujando desde fuera, es casi imposible."],
+ ["b1", "esperar", "Tercer error: esperar a que el coche se llene para abrir. Es un mito. Tarda demasiado, y bajo el agua todo es más difícil. A oscuras, con frío y sin aire, casi nadie encuentra la salida a tiempo."],
+ ["c1", "salir", "Así que Tomás hace lo primero: se quita el cinturón."],
+ ["c2", "salir", "Luego baja la ventanilla, mientras el agua todavía no la cubre. Si no baja, la rompe por una esquina con un martillo de emergencia. Nunca el parabrisas, que no se rompe así."],
+ ["z1", "final", "Y el truco final son cuatro pasos, en este orden: cinturón, ventana, niños, y fuera. Sale por la ventana sin esperar, y nada hacia arriba. Y ya fuera, entonces sí, llama a emergencias."],
+ ["z2", "final", "¿Tú habrías intentado abrir la puerta?"]
+]
